@@ -1,0 +1,15 @@
+{
+  "build": "6jqz-d88593",
+  "stack": [
+    "go",
+    "csharp",
+    "java"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 343,
+  "rev": "tcs9-5d52"
+}
